@@ -6,6 +6,7 @@
     <title>Pizzeria Odio Napoli</title>
     <link rel="stylesheet" href="css/style.css">
     <style>
+        /* Nasconde le schede non attive */
         .tm-tab-content {
             display: none;
         }
@@ -16,6 +17,7 @@
 </head>
 <body>
     <div class="container">
+        <!-- Header -->
         <header class="tm-header">
             <div class="tm-header-inner">
                 <span class="tm-site-icon">🍕</span>
@@ -23,6 +25,7 @@
             </div>
         </header>
 
+        <!-- Navigation Tabs -->
         <nav class="tm-nav">
             <ul class="tm-nav-ul">
                 <li class="tm-nav-li"><a href="#Antipasti" class="tm-nav-link active" onclick="openTab(event, 'Antipasti')">Antipasti</a></li>
@@ -32,6 +35,7 @@
             </ul>
         </nav>
 
+        <!-- Menu Content -->
         <div class="tm-section">
             
             <!-- elenco antipasti (Petrelli) -->
@@ -165,3 +169,134 @@
                     </div>
                     <div class="tm-list-item">
                         <img src="img/prosciutto_funghi.webp" alt="Prosciutto e Funghi" class="tm-list-item-img">
+                        <div class="tm-black-bg tm-list-item-text">
+                            <h3 class="tm-list-item-name">Prosciutto e Funghi <span class="tm-list-item-price">&euro;9.50</span></h3>
+                        </div>
+                    </div>
+                    <div class="tm-list-item">
+                        <img src="img/crudo_rucola.jpg" alt="Crudo Rucola e Grana" class="tm-list-item-img">
+                        <div class="tm-black-bg tm-list-item-text">
+                            <h3 class="tm-list-item-name">Crudo, Rucola e Grana <span class="tm-list-item-price">&euro;11.50</span></h3>
+                        </div>
+                    </div>
+                    <div class="tm-list-item">
+                        <img src="img/mortadella_pistacchio.jpg" alt="Mortadella e Pistacchio" class="tm-list-item-img">
+                        <div class="tm-black-bg tm-list-item-text">
+                            <h3 class="tm-list-item-name">Mortadella e Pistacchio <span class="tm-list-item-price">&euro;12.00</span></h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- elenco bevande (Florea) -->
+            <div id="Bevande" class="tm-tab-content">
+                <div class="tm-list">
+                    <div class="tm-list-item">
+                        <img src="img/acqua.jpg" alt="Acqua Minerale" class="tm-list-item-img">
+                        <div class="tm-black-bg tm-list-item-text">
+                            <h3 class="tm-list-item-name">Acqua Naturale / Frizzante (75cl) <span class="tm-list-item-price">&euro;2.50</span></h3>
+                        </div>
+                    </div>
+                    <div class="tm-list-item">
+                        <img src="img/cocacola.jpg" alt="Coca-Cola" class="tm-list-item-img">
+                        <div class="tm-black-bg tm-list-item-text">
+                            <h3 class="tm-list-item-name">Coca-Cola / Coca-Cola Zero (33cl) <span class="tm-list-item-price">&euro;3.50</span></h3>
+                        </div>
+                    </div>
+                    <div class="tm-list-item">
+                        <img src="img/birra.jpg" alt="Birra Artigianale" class="tm-list-item-img">
+                        <div class="tm-black-bg tm-list-item-text">
+                            <h3 class="tm-list-item-name">Birra Bionda Artigianale (0.4L) <span class="tm-list-item-price">&euro;5.50</span></h3>
+                        </div>
+                    </div>
+                    <div class="tm-list-item">
+                        <img src="img/espresso.png" alt="Caffè Espresso" class="tm-list-item-img">
+                        <div class="tm-black-bg tm-list-item-text">
+                            <h3 class="tm-list-item-name">Caff&egrave; Espresso <span class="tm-list-item-price">&euro;1.50</span></h3>
+                        </div>
+                    </div>
+                    <div class="tm-list-item">
+                        <img src="img/fanta.jpg" alt="Fanta" class="tm-list-item-img">
+                        <div class="tm-black-bg tm-list-item-text">
+                            <h3 class="tm-list-item-name">Fanta (33cl) <span class="tm-list-item-price">&euro;3.50</span></h3>
+                        </div>
+                    </div>
+                    <div class="tm-list-item">
+                        <img src="img/sprite.webp" alt="Sprite" class="tm-list-item-img">
+                        <div class="tm-black-bg tm-list-item-text">
+                            <h3 class="tm-list-item-name">Sprite (33cl) <span class="tm-list-item-price">&euro;3.50</span></h3>
+                        </div>
+                    </div>
+                    <div class="tm-list-item">
+                        <img src="img/the_pesca.jpg" alt="Thè Freddo" class="tm-list-item-img">
+                        <div class="tm-black-bg tm-list-item-text">
+                            <h3 class="tm-list-item-name">Th&egrave; Freddo Pesca / Limone (33cl) <span class="tm-list-item-price">&euro;3.50</span></h3>
+                        </div>
+                    </div>
+                    <div class="tm-list-item">
+                        <img src="img/vino_rosso.jpg" alt="Vino Rosso" class="tm-list-item-img">
+                        <div class="tm-black-bg tm-list-item-text">
+                            <h3 class="tm-list-item-name">Vino Rosso della Casa (0.5L) <span class="tm-list-item-price">&euro;7.00</span></h3>
+                        </div>
+                    </div>
+                    <div class="tm-list-item">
+                        <img src="img/vino_bianco.jpg" alt="Vino Bianco" class="tm-list-item-img">
+                        <div class="tm-black-bg tm-list-item-text">
+                            <h3 class="tm-list-item-name">Vino Bianco della Casa (0.5L) <span class="tm-list-item-price">&euro;7.00</span></h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- elenco dolci (Marin) -->
+            <div id="Dolci" class="tm-tab-content">
+                <div class="tm-list">
+                    <div class="tm-list-item">
+                        <img src="img/tiramisu.webp" alt="Tiramisù" class="tm-list-item-img">
+                        <div class="tm-black-bg tm-list-item-text">
+                            <h3 class="tm-list-item-name">Tiramis&ugrave; della Casa <span class="tm-list-item-price">&euro;5.50</span></h3>
+                        </div>
+                    </div>
+                    <div class="tm-list-item">
+                        <img src="img/pannacotta.png" alt="Panna Cotta" class="tm-list-item-img">
+                        <div class="tm-black-bg tm-list-item-text">
+                            <h3 class="tm-list-item-name">Panna Cotta ai Frutti di Bosco <span class="tm-list-item-price">&euro;5.00</span></h3>
+                        </div>
+                    </div>
+                    <div class="tm-list-item">
+                        <img src="img/cheesecake.jpg" alt="Cheesecake" class="tm-list-item-img">
+                        <div class="tm-black-bg tm-list-item-text">
+                            <h3 class="tm-list-item-name">Cheesecake al Pistacchio <span class="tm-list-item-price">&euro;6.00</span></h3>
+                        </div>
+                    </div>
+                    <div class="tm-list-item">
+                        <img src="img/tortino.jpg" alt="Tortino al Cioccolato" class="tm-list-item-img">
+                        <div class="tm-black-bg tm-list-item-text">
+                            <h3 class="tm-list-item-name">Tortino Caldo al Cioccolato <span class="tm-list-item-price">&euro;6.50</span></h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <!-- end Menu Page -->
+    </div>
+
+    <script>
+        function openTab(evt, tabName) {
+            evt.preventDefault();
+            var i, tabcontent, tablinks;
+            tabcontent = document.getElementsByClassName("tm-tab-content");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].classList.remove("active");
+            }
+            tablinks = document.getElementsByClassName("tm-nav-link");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].classList.remove("active");
+            }
+            document.getElementById(tabName).classList.add("active");
+            evt.currentTarget.classList.add("active");
+        }
+    </script>
+</body>
+</html>
