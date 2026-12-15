@@ -1,169 +1,178 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pizzeria Odio Napoli</title>
-    <link rel="stylesheet" href="css/style.css">
-    <style>
-        /* Nasconde le schede non attive */
-        .tm-tab-content {
-            display: none;
-        }
-        .tm-tab-content.active {
-            display: block;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pizzeria Odio Napoli</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+.tm-tab-content { display: none; }
+.tm-tab-content.active { display: block; }
+</style>
 </head>
 <body>
-    <div class="container">
-        <!-- Header -->
-        <header class="tm-header">
-            <div class="tm-header-inner">
-                <span class="tm-site-icon">🍕</span>
-                <h1 class="tm-site-title">Pizzeria Odio Napoli</h1>
-            </div>
-        </header>
+<div class="container">
+<header class="tm-header">
+<div class="tm-header-inner">
+<span class="tm-site-icon">🍕</span>
+<h1 class="tm-site-title">Pizzeria Odio Napoli</h1>
+</div>
+</header>
 
-        <!-- Navigation Tabs -->
-        <nav class="tm-nav">
-            <ul class="tm-nav-ul">
-                <li class="tm-nav-li"><a href="#Antipasti" class="tm-nav-link active" onclick="openTab(event, 'Antipasti')">Antipasti</a></li>
-                <li class="tm-nav-li"><a href="#Pizze" class="tm-nav-link" onclick="openTab(event, 'Pizze')">Pizze</a></li>
-                <li class="tm-nav-li"><a href="#Bevande" class="tm-nav-link" onclick="openTab(event, 'Bevande')">Bevande</a></li>
-                <li class="tm-nav-li"><a href="#Dolci" class="tm-nav-link" onclick="openTab(event, 'Dolci')">Dolci</a></li>
-            </ul>
-        </nav>
+<nav class="tm-nav">
+<ul class="tm-nav-ul">
+<li class="tm-nav-li"><a href="#Antipasti" class="tm-nav-link active" onclick="openTab(event, 'Antipasti')">Antipasti</a></li>
+<li class="tm-nav-li"><a href="#Pizze" class="tm-nav-link" onclick="openTab(event, 'Pizze')">Pizze</a></li>
+<li class="tm-nav-li"><a href="#Bevande" class="tm-nav-link" onclick="openTab(event, 'Bevande')">Bevande</a></li>
+<li class="tm-nav-li"><a href="#Dolci" class="tm-nav-link" onclick="openTab(event, 'Dolci')">Dolci</a></li>
+</ul>
+</nav>
 
-        <!-- Menu Content -->
-        <div class="tm-section">
-            
-            <!-- elenco antipasti (Petrelli - 9 totali) -->
-            <div id="Antipasti" class="tm-tab-content active">
-                <div class="tm-list">
-                    <div class="tm-list-item">
-                        <img src="img/suppli.webp" alt="Supplì al Telefono" class="tm-list-item-img">
-                        <div class="tm-black-bg tm-list-item-text">
-                            <h3 class="tm-list-item-name">Suppl&igrave; al Telefono <span class="tm-list-item-price">&euro;2.50</span></h3>
-                        </div>
-                    </div>
-                    <div class="tm-list-item">
-                        <img src="img/fiori_zucca.jpg" alt="Fiori di Zucca" class="tm-list-item-img">
-                        <div class="tm-black-bg tm-list-item-text">
-                            <h3 class="tm-list-item-name">Fiori di Zucca Fritti <span class="tm-list-item-price">&euro;3.50</span></h3>
-                        </div>
-                    </div>
-                    <div class="tm-list-item">
-                        <img src="img/bruschette.jpg" alt="Bruschette Miste" class="tm-list-item-img">
-                        <div class="tm-black-bg tm-list-item-text">
-                            <h3 class="tm-list-item-name">Tris di Bruschette <span class="tm-list-item-price">&euro;6.00</span></h3>
-                        </div>
-                    </div>
-                    <div class="tm-list-item">
-                        <img src="img/tagliere.jpg" alt="Tagliere Rustico" class="tm-list-item-img">
-                        <div class="tm-black-bg tm-list-item-text">
-                            <h3 class="tm-list-item-name">Tagliere della Casa <span class="tm-list-item-price">&euro;14.00</span></h3>
-                        </div>
-                    </div>
-                    <div class="tm-list-item">
-                        <img src="img/crocchette.jpg" alt="Crocchette di Patate" class="tm-list-item-img">
-                        <div class="tm-black-bg tm-list-item-text">
-                            <h3 class="tm-list-item-name">Crocchette di Patate <span class="tm-list-item-price">&euro;3.00</span></h3>
-                        </div>
-                    </div>
-                    <div class="tm-list-item">
-                        <img src="img/olive_ascolane.jpg" alt="Olive Ascolane" class="tm-list-item-img">
-                        <div class="tm-black-bg tm-list-item-text">
-                            <h3 class="tm-list-item-name">Olive Ascolane (6 pz) <span class="tm-list-item-price">&euro;5.00</span></h3>
-                        </div>
-                    </div>
-                    <div class="tm-list-item">
-                        <img src="img/patatine.jpg" alt="Patatine Fritte" class="tm-list-item-img">
-                        <div class="tm-black-bg tm-list-item-text">
-                            <h3 class="tm-list-item-name">Patatine Fritte <span class="tm-list-item-price">&euro;4.50</span></h3>
-                        </div>
-                    </div>
-                    <div class="tm-list-item">
-                        <img src="img/caprese.jpg" alt="Caprese" class="tm-list-item-img">
-                        <div class="tm-black-bg tm-list-item-text">
-                            <h3 class="tm-list-item-name">Caprese Classica <span class="tm-list-item-price">&euro;7.50</span></h3>
-                        </div>
-                    </div>
-                    <div class="tm-list-item">
-                        <img src="img/arancini.jpg" alt="Arancini Siciliani" class="tm-list-item-img">
-                        <div class="tm-black-bg tm-list-item-text">
-                            <h3 class="tm-list-item-name">Arancini al Rag&ugrave; <span class="tm-list-item-price">&euro;3.50</span></h3>
-                        </div>
-                    </div>
-                </div>
-            </div>
+<div class="tm-section">
 
-            <!-- elenco pizze (Mancini - 14 totali) -->
-            <div id="Pizze" class="tm-tab-content">
-                <div class="tm-list">
-                    <div class="tm-list-item">
-                        <img src="img/pizza1.jpg" alt="Pizza Margherita" class="tm-list-item-img">
-                        <div class="tm-black-bg tm-list-item-text">
-                            <h3 class="tm-list-item-name">Pizza Margherita <span class="tm-list-item-price">&euro;8.00</span></h3>
-                        </div>
-                    </div>
-                    <div class="tm-list-item">
-                        <img src="img/diavola.jpg" alt="Pizza Diavola" class="tm-list-item-img">
-                        <div class="tm-black-bg tm-list-item-text">
-                            <h3 class="tm-list-item-name">Pizza Diavola <span class="tm-list-item-price">&euro;9.50</span></h3>
-                        </div>
-                    </div>
-                    <div class="tm-list-item">
-                        <img src="img/quattro_formaggi.jpg" alt="Quattro Formaggi" class="tm-list-item-img">
-                        <div class="tm-black-bg tm-list-item-text">
-                            <h3 class="tm-list-item-name">Quattro Formaggi <span class="tm-list-item-price">&euro;10.50</span></h3>
-                        </div>
-                    </div>
-                    <div class="tm-list-item">
-                        <img src="img/capricciosa.jpg" alt="Pizza Capricciosa" class="tm-list-item-img">
-                        <div class="tm-black-bg tm-list-item-text">
-                            <h3 class="tm-list-item-name">Pizza Capricciosa <span class="tm-list-item-price">&euro;11.00</span></h3>
-                        </div>
-                    </div>
-                    <div class="tm-list-item">
-                        <img src="img/marinara.jpg" alt="Pizza Marinara" class="tm-list-item-img">
-                        <div class="tm-black-bg tm-list-item-text">
-                            <h3 class="tm-list-item-name">Pizza Marinara <span class="tm-list-item-price">&euro;6.50</span></h3>
-                        </div>
-                    </div>
-                    <div class="tm-list-item">
-                        <img src="img/napoli.jpg" alt="Pizza Napoli" class="tm-list-item-img">
-                        <div class="tm-black-bg tm-list-item-text">
-                            <h3 class="tm-list-item-name">Pizza Napoli <span class="tm-list-item-price">&euro;8.50</span></h3>
-                        </div>
-                    </div>
-                    <div class="tm-list-item">
-                        <img src="img/quattro_stagioni.jpg" alt="Quattro Stagioni" class="tm-list-item-img">
-                        <div class="tm-black-bg tm-list-item-text">
-                            <h3 class="tm-list-item-name">Quattro Stagioni <span class="tm-list-item-price">&euro;11.00</span></h3>
-                        </div>
-                    </div>
-                    <div class="tm-list-item">
-                        <img src="img/bufalina.jpeg" alt="Pizza Bufalina" class="tm-list-item-img">
-                        <div class="tm-black-bg tm-list-item-text">
-                            <h3 class="tm-list-item-name">Pizza Bufalina <span class="tm-list-item-price">&euro;10.00</span></h3>
-                        </div>
-                    </div>
-                    <div class="tm-list-item">
-                        <img src="img/boscaiola.jpg" alt="Pizza Boscaiola" class="tm-list-item-img">
-                        <div class="tm-black-bg tm-list-item-text">
-                            <h3 class="tm-list-item-name">Pizza Boscaiola <span class="tm-list-item-price">&euro;10.50</span></h3>
-                        </div>
-                    </div>
-                    <div class="tm-list-item">
-                        <img src="img/ortolana.jpg" alt="Pizza Ortolana" class="tm-list-item-img">
-                        <div class="tm-black-bg tm-list-item-text">
-                            <h3 class="tm-list-item-name">Pizza Ortolana <span class="tm-list-item-price">&euro;9.50</span></h3>
-                        </div>
-                    </div>
-                    <div class="tm-list-item">
-                        <img src="img/tonno_cipolla.jpg" alt="Tonno e Cipolla" class="tm-list-item-img">
-                        <div class="tm-black-bg tm-list-item-text">
-                            <h3 class="tm-list-item-name">Tonno e Cipolla <span class="tm-list-item-price">&euro;9.50</span></h3>
-                        </div>
-                    </div>
+<div id="Antipasti" class="tm-tab-content active">
+<div class="tm-list">
+<div class="tm-list-item">
+<img src="img/suppli.webp" alt="Supplì al Telefono" class="tm-list-item-img">
+<div class="tm-black-bg tm-list-item-text"><h3 class="tm-list-item-name">Suppl&igrave; al Telefono <span class="tm-list-item-price">&euro;2.50</span></h3></div>
+</div>
+<div class="tm-list-item">
+<img src="img/fiori_zucca.jpg" alt="Fiori di Zucca" class="tm-list-item-img">
+<div class="tm-black-bg tm-list-item-text"><h3 class="tm-list-item-name">Fiori di Zucca Fritti <span class="tm-list-item-price">&euro;3.50</span></h3></div>
+</div>
+<div class="tm-list-item">
+<img src="img/bruschette.jpg" alt="Bruschette Miste" class="tm-list-item-img">
+<div class="tm-black-bg tm-list-item-text"><h3 class="tm-list-item-name">Tris di Bruschette <span class="tm-list-item-price">&euro;6.00</span></h3></div>
+</div>
+<div class="tm-list-item">
+<img src="img/tagliere.jpg" alt="Tagliere Rustico" class="tm-list-item-img">
+<div class="tm-black-bg tm-list-item-text"><h3 class="tm-list-item-name">Tagliere della Casa <span class="tm-list-item-price">&euro;14.00</span></h3></div>
+</div>
+<div class="tm-list-item">
+<img src="img/crocchette.jpg" alt="Crocchette di Patate" class="tm-list-item-img">
+<div class="tm-black-bg tm-list-item-text"><h3 class="tm-list-item-name">Crocchette di Patate <span class="tm-list-item-price">&euro;3.00</span></h3></div>
+</div>
+<div class="tm-list-item">
+<img src="img/olive_ascolane.jpg" alt="Olive Ascolane" class="tm-list-item-img">
+<div class="tm-black-bg tm-list-item-text"><h3 class="tm-list-item-name">Olive Ascolane (6 pz) <span class="tm-list-item-price">&euro;5.00</span></h3></div>
+</div>
+<div class="tm-list-item">
+<img src="img/patatine.jpg" alt="Patatine Fritte" class="tm-list-item-img">
+<div class="tm-black-bg tm-list-item-text"><h3 class="tm-list-item-name">Patatine Fritte <span class="tm-list-item-price">&euro;4.50</span></h3></div>
+</div>
+<div class="tm-list-item">
+<img src="img/caprese.jpg" alt="Caprese" class="tm-list-item-img">
+<div class="tm-black-bg tm-list-item-text"><h3 class="tm-list-item-name">Caprese Classica <span class="tm-list-item-price">&euro;7.50</span></h3></div>
+</div>
+<div class="tm-list-item">
+<img src="img/arancini.jpg" alt="Arancini Siciliani" class="tm-list-item-img">
+<div class="tm-black-bg tm-list-item-text"><h3 class="tm-list-item-name">Arancini al Rag&ugrave; <span class="tm-list-item-price">&euro;3.50</span></h3></div>
+</div>
+</div>
+</div>
+
+<div id="Pizze" class="tm-tab-content">
+<div class="tm-list">
+<div class="tm-list-item">
+<img src="img/pizza1.jpg" alt="Pizza Margherita" class="tm-list-item-img">
+<div class="tm-black-bg tm-list-item-text"><h3 class="tm-list-item-name">Pizza Margherita <span class="tm-list-item-price">&euro;8.00</span></h3></div>
+</div>
+<div class="tm-list-item">
+<img src="img/diavola.jpg" alt="Pizza Diavola" class="tm-list-item-img">
+<div class="tm-black-bg tm-list-item-text"><h3 class="tm-list-item-name">Pizza Diavola <span class="tm-list-item-price">&euro;9.50</span></h3></div>
+</div>
+<div class="tm-list-item">
+<img src="img/quattro_formaggi.jpg" alt="Quattro Formaggi" class="tm-list-item-img">
+<div class="tm-black-bg tm-list-item-text"><h3 class="tm-list-item-name">Quattro Formaggi <span class="tm-list-item-price">&euro;10.50</span></h3></div>
+</div>
+<div class="tm-list-item">
+<img src="img/capricciosa.jpg" alt="Pizza Capricciosa" class="tm-list-item-img">
+<div class="tm-black-bg tm-list-item-text"><h3 class="tm-list-item-name">Pizza Capricciosa <span class="tm-list-item-price">&euro;11.00</span></h3></div>
+</div>
+<div class="tm-list-item">
+<img src="img/marinara.jpg" alt="Pizza Marinara" class="tm-list-item-img">
+<div class="tm-black-bg tm-list-item-text"><h3 class="tm-list-item-name">Pizza Marinara <span class="tm-list-item-price">&euro;6.50</span></h3></div>
+</div>
+<div class="tm-list-item">
+<img src="img/napoli.jpg" alt="Pizza Napoli" class="tm-list-item-img">
+<div class="tm-black-bg tm-list-item-text"><h3 class="tm-list-item-name">Pizza Napoli <span class="tm-list-item-price">&euro;8.50</span></h3></div>
+</div>
+<div class="tm-list-item">
+<img src="img/quattro_stagioni.jpg" alt="Quattro Stagioni" class="tm-list-item-img">
+<div class="tm-black-bg tm-list-item-text"><h3 class="tm-list-item-name">Quattro Stagioni <span class="tm-list-item-price">&euro;11.00</span></h3></div>
+</div>
+<div class="tm-list-item">
+<img src="img/bufalina.jpeg" alt="Pizza Bufalina" class="tm-list-item-img">
+<div class="tm-black-bg tm-list-item-text"><h3 class="tm-list-item-name">Pizza Bufalina <span class="tm-list-item-price">&euro;10.00</span></h3></div>
+</div>
+<div class="tm-list-item">
+<img src="img/boscaiola.jpg" alt="Pizza Boscaiola" class="tm-list-item-img">
+<div class="tm-black-bg tm-list-item-text"><h3 class="tm-list-item-name">Pizza Boscaiola <span class="tm-list-item-price">&euro;10.50</span></h3></div>
+</div>
+<div class="tm-list-item">
+<img src="img/ortolana.jpg" alt="Pizza Ortolana" class="tm-list-item-img">
+<div class="tm-black-bg tm-list-item-text"><h3 class="tm-list-item-name">Pizza Ortolana <span class="tm-list-item-price">&euro;9.50</span></h3></div>
+</div>
+<div class="tm-list-item">
+<img src="img/tonno_cipolla.jpg" alt="Tonno e Cipolla" class="tm-list-item-img">
+<div class="tm-black-bg tm-list-item-text"><h3 class="tm-list-item-name">Tonno e Cipolla <span class="tm-list-item-price">&euro;9.50</span></h3></div>
+</div>
+<div class="tm-list-item">
+<img src="img/prosciutto_funghi.webp" alt="Prosciutto e Funghi" class="tm-list-item-img">
+<div class="tm-black-bg tm-list-item-text"><h3 class="tm-list-item-name">Prosciutto e Funghi <span class="tm-list-item-price">&euro;9.50</span></h3></div>
+</div>
+<div class="tm-list-item">
+<img src="img/crudo_rucola.jpg" alt="Crudo Rucola e Grana" class="tm-list-item-img">
+<div class="tm-black-bg tm-list-item-text"><h3 class="tm-list-item-name">Crudo, Rucola e Grana <span class="tm-list-item-price">&euro;11.50</span></h3></div>
+</div>
+<div class="tm-list-item">
+<img src="img/mortadella_pistacchio.jpg" alt="Mortadella e Pistacchio" class="tm-list-item-img">
+<div class="tm-black-bg tm-list-item-text"><h3 class="tm-list-item-name">Mortadella e Pistacchio <span class="tm-list-item-price">&euro;12.00</span></h3></div>
+</div>
+</div>
+</div>
+
+<div id="Bevande" class="tm-tab-content">
+<div class="tm-list">
+<div class="tm-list-item">
+<img src="img/acqua.jpg" alt="Acqua Minerale" class="tm-list-item-img">
+<div class="tm-black-bg tm-list-item-text"><h3 class="tm-list-item-name">Acqua Naturale / Frizzante (75cl) <span class="tm-list-item-price">&euro;2.50</span></h3></div>
+</div>
+<div class="tm-list-item">
+<img src="img/cocacola.jpg" alt="Coca-Cola" class="tm-list-item-img">
+<div class="tm-black-bg tm-list-item-text"><h3 class="tm-list-item-name">Coca-Cola / Coca-Cola Zero (33cl) <span class="tm-list-item-price">&euro;3.50</span></h3></div>
+</div>
+<div class="tm-list-item">
+<img src="img/birra.jpg" alt="Birra Artigianale" class="tm-list-item-img">
+<div class="tm-black-bg tm-list-item-text"><h3 class="tm-list-item-name">Birra Bionda Artigianale (0.4L) <span class="tm-list-item-price">&euro;5.50</span></h3></div>
+</div>
+<div class="tm-list-item">
+<img src="img/espresso.png" alt="Caffè Espresso" class="tm-list-item-img">
+<div class="tm-black-bg tm-list-item-text"><h3 class="tm-list-item-name">Caff&egrave; Espresso <span class="tm-list-item-price">&euro;1.50</span></h3></div>
+</div>
+<div class="tm-list-item">
+<img src="img/fanta.jpg" alt="Fanta" class="tm-list-item-img">
+<div class="tm-black-bg tm-list-item-text"><h3 class="tm-list-item-name">Fanta (33cl) <span class="tm-list-item-price">&euro;3.50</span></h3></div>
+</div>
+<div class="tm-list-item">
+<img src="img/sprite.webp" alt="Sprite" class="tm-list-item-img">
+<div class="tm-black-bg tm-list-item-text"><h3 class="tm-list-item-name">Sprite (33cl) <span class="tm-list-item-price">&euro;3.50</span></h3></div>
+</div>
+<div class="tm-list-item">
+<img src="img/the_pesca.jpg" alt="Thè Freddo" class="tm-list-item-img">
+<div class="tm-black-bg tm-list-item-text"><h3 class="tm-list-item-name">Th&egrave; Freddo Pesca / Limone (33cl) <span class="tm-list-item-price">&euro;3.50</span></h3></div>
+</div>
+<div class="tm-list-item">
+<img src="img/vino_rosso.jpg" alt="Vino Rosso" class="tm-list-item-img">
+<div class="tm-black-bg tm-list-item-text"><h3 class="tm-list-item-name">Vino Rosso della Casa (0.5L) <span class="tm-list-item-price">&euro;7.00</span></h3></div>
+</div>
+<div class="tm-list-item">
+<img src="img/vino_bianco.jpg" alt="Vino Bianco" class="tm-list-item-img">
+<div class="tm-black-bg tm-list-item-text"><h3 class="tm-list-item-name">Vino Bianco della Casa (0.5L) <span class="tm-list-item-price">&euro;7.00</span></h3></div>
+</div>
+</div>
+</div>
+
+<div id="Dolci" class="tm-tab-content">
+<div class="tm-list">
+<div class="tm-list-item">
